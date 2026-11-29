@@ -5,4 +5,4 @@ const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 
 let products=[];
 const highest=p=>Math.max(...p.offers.map(o=>o.price));
-(async()=>{try{const r=await fetch('catalog.json?v=20261128-offers');if(!r.ok)throw Error();const data=await r.json();products=data.products;if(typeof renderSuperDeals==='function')renderSuperDeals()}catch{document.querySelector('#gapMode').disabled=true;document.querySelector('#gapMode').title='No pudimos cargar las comparaciones. Recarga para volver a intentar.'}})();
+(async()=>{try{const r=await fetch('catalog.json?v=20261128-sps');if(!r.ok)throw Error();const data=await r.json();products=data.products;if(typeof renderSuperDeals==='function')renderSuperDeals()}catch{document.querySelector('#gapMode').disabled=true;document.querySelector('#gapMode').title='No pudimos cargar las comparaciones. Recarga para volver a intentar.'}})();
